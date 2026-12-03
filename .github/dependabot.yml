@@ -1,0 +1,11 @@
+# Action'lar ve Python paketleri için aylık güncelleme önerileri (sabitlenmiş sürümler eskimesin).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: monthly
