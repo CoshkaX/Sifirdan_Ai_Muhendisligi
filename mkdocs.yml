@@ -51,6 +51,11 @@ markdown_extensions:
   - pymdownx.tabbed:
       alternate_style: true
 
+extra:
+  # Ziyaretçi sayacı (GoatCounter: çerezsiz, sayfada görünmez). goatcounter.com'da
+  # ücretsiz hesap açıp seçtiğin site kodunu buraya yaz; boşsa hiçbir şey yüklenmez.
+  goatcounter: ""
+
 extra_css:
   - stylesheets/extra.css?v=20261126-6
 
